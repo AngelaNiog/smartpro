@@ -1,0 +1,19 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, san-serif;
+}
+
+body{
+background-image: URL('pic1.jpg');
+background-color: white;
+background-size: fullscreen;
+}
+.navbar{
+color:white;
+background-color: white;
+}
+.details{
+color: red;
+}
